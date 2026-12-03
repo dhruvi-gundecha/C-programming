@@ -1,0 +1,28 @@
+#include <stdio.h>
+int main()
+{
+    int size;
+
+    printf("enter the array size : ");
+    scanf("%d", &size);
+
+    int arr1[size], arr2[size];
+
+    for (int i = 0; i < size; i++)
+    {
+        printf("enter the array elements : ");
+        scanf("%d", &arr1[i]);
+    }
+    int *p1 = arr1;
+    int *p2 = arr2;
+    for (int i = 0; i < size; i++)
+    {
+        *(p2 + i) = *(p1 + i);
+    }
+
+    for (int i = 0; i < size; i++)
+    {
+        printf("  %d  ", *(p2 + i));
+    }
+    return 0;
+}
