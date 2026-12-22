@@ -1,91 +1,96 @@
-# C Programming
+# C Programming 💻
 
-A collection of my **C programming practice, concepts, and problem-solving programs** created while learning C from the fundamentals.
+Welcome to my C Programming repository!
 
-## © Copyright
+This repository contains my C programming learning journey, including practice programs, lab exercises, concepts, and projects.
 
-© 2026 Dhruvi Gundecha. All Rights Reserved.
-
-All source code, programs, solutions, and other original content in this repository are my own work.
-
-You may view this repository for learning and reference purposes. **Do not copy, reproduce, redistribute, or publish my code as your own without my permission.**
-
-For permission to use or reproduce any part of this repository, please contact me first.
+I'm using this repository to strengthen my programming fundamentals and problem-solving skills.
+---
 
 ## 📚 Topics Covered
 
-* C Basics
-* Variables & Data Types
-* Input & Output
-* Operators
-* Conditional Statements
+| No. | Topic | Concepts |
+|---|---|---|
+| 01 | C Fundamentals | Introduction, syntax, program structure |
+| 02 | Variables & Data Types | Variables, constants, data types |
+| 03 | Input & Output | `printf()`, `scanf()` |
+| 04 | Operators | Arithmetic, relational, logical |
+| 05 | Conditional Statements | `if`, `if-else`, `else-if`, `switch` |
+| 06 | Loops | `for`, `while`, `do-while` |
+| 07 | Arrays | Traversal, searching, insertion, deletion, rotation |
+| 08 | Strings | String functions, reversal, palindrome |
+| 09 | Functions | Function declaration, definition, calling |
+| 10 | Structures | User-defined data types |
+| 11 | Pointers | Pointer fundamentals and operations |
+| 12 | Dynamic Memory Allocation | Dynamic memory concepts |
+| 13 | File Handling | File operations |
 
-  * `if`
-  * `if-else`
-  * `else-if`
-  * `switch`
-* Loops
+---
 
-  * `for`
-  * `while`
-  * `do-while`
-* Arrays
-
-  * Traversal
-  * Searching
-  * Insertion
-  * Deletion
-  * Rotation
-  * Duplicate elements
-  * Frequency
-* Strings
-
-  * String input
-  * `strlen()`
-  * `strcpy()`
-  * `strcmp()`
-  * `strcat()`
-  * String reversal
-  * Palindrome
-* Functions
-* Structures
-* Pointers
-* Dynamic Memory Allocation
-* File Handling
-
-## 🗂️ Repository Structure
+## 📂 Repository Structure
 
 ```text
-C/
+C-programming/
 │
-├── Basics/
-├── Conditional_Statements/
-├── Loops/
-├── Arrays/
-├── Strings/
-├── Functions/
-├── Structures/
-├── Pointers/
-├── Dynamic_Memory/
-└── File_Handling/
+├── DAY-01/
+├── DAY-02/
+├── DAY-03/
+├── DAY-04/
+├── DAY-05/
+├── DAY-06/
+├── DAY-07/
+├── DAY-08/
+├── DAY-09/
+├── DAY-10/
+├── DAY-11/
+├── DAY-12/
+│
+├── LAB_WORK/
+│
+└── README.md
 ```
 
-## 🎯 Purpose
+### 📁 Folder Description
 
-The purpose of this repository is to:
+- **DAY-01 to DAY-12:** Daily programming practice and learning exercises.
+- **LAB_WORK:** College laboratory programs and practical exercises.
+- **README.md:** Overview and documentation of this repository.
 
-* Build strong C programming fundamentals
-* Practice programming regularly
-* Improve logical thinking and problem-solving
-* Prepare for Data Structures and Algorithms
-* Maintain my programming progress in one place
+---
 
-## 🧠 Learning Approach
+## 🎯 Repository Objectives
 
-I am following a step-by-step approach:
+- Build strong programming fundamentals.
+- Understand programming logic and concepts.
+- Improve logical thinking and problem-solving abilities.
+- Practise writing clean and readable code.
+- Develop a foundation for Data Structures and Algorithms.
+- Maintain a consistent record of my learning progress.
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| C | Programming Language |
+| GCC | C Compiler |
+| Visual Studio Code | Code Editor |
+| Git | Version Control |
+| GitHub | Code Hosting & Portfolio |
+
+---
+
+## 🚀 Learning Roadmap
+
+My learning journey follows this progression:
 
 ```text
 C Fundamentals
+      ↓
+Conditional Statements
+      ↓
+Loops
       ↓
 Arrays
       ↓
@@ -93,28 +98,46 @@ Strings
       ↓
 Functions
       ↓
-Pointers
-      ↓
 Structures
       ↓
-Dynamic Memory
+Pointers
+      ↓
+Dynamic Memory Allocation
       ↓
 File Handling
       ↓
 Data Structures & Algorithms
 ```
 
-## 🛠️ Tools
+---
 
-* **Language:** C
-* **Compiler:** GCC
-* **Editor:** Visual Studio Code
-* **Version Control:** Git & GitHub
+## 👩‍💻 Author
 
-## 🚀 Goal
+**Dhruvi Gundecha**
 
-Build a strong foundation in C and use it as the base for learning **Data Structures, Algorithms, and advanced programming concepts**.
+- GitHub: [@dhruvi-gundecha](https://github.com/dhruvi-gundecha)
+- Repository: [C-programming](https://github.com/dhruvi-gundecha/C-programming)
 
 ---
 
-**Learning → Practicing → Building → Improving**
+## 📌 Learning Philosophy
+
+**Learn → Practise → Build → Improve**
+
+Every program is an opportunity to understand a concept better and improve my programming skills.
+
+---
+
+## © Copyright
+
+© 2026 Dhruvi Gundecha. All Rights Reserved.
+
+All original source code, programs, solutions, and content in this repository are my own work.
+
+This repository is available for learning and reference purposes. Copying, reproducing, redistributing, or publishing my original work as your own is not permitted without my permission.
+
+For permission to use any part of this repository, please contact me.
+
+---
+
+⭐ Thank you for visiting my C Programming Repository!
