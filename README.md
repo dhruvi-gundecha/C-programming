@@ -1,4 +1,4 @@
-C Programming 🖥️
+# C Programming 💻
 
 Welcome to my C Programming repository!
 
